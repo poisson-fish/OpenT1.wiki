@@ -6,10 +6,10 @@ These links update after successful main builds. Each linked snapshot keeps its 
 
 | Platform | Download |
 | --- | --- |
-| Windows x64 | [OpenT1-windows-x64.zip](https://github.com/poisson-fish/OpenT1/releases/download/main-5809f53ffe9b-381616534c3f/OpenT1-windows-x64.zip) |
-| Linux x64 | [OpenT1-linux-x64.tar.gz](https://github.com/poisson-fish/OpenT1/releases/download/main-5809f53ffe9b-381616534c3f/OpenT1-linux-x64.tar.gz) |
-| macOS ARM64 | [OpenT1-macos-arm64.tar.gz](https://github.com/poisson-fish/OpenT1/releases/download/main-5809f53ffe9b-381616534c3f/OpenT1-macos-arm64.tar.gz) |
+| Windows x64 | [OpenT1-windows-x64.zip](https://github.com/poisson-fish/OpenT1/releases/download/v0.1.0-alpha.5/OpenT1-windows-x64.zip) |
+| Linux x64 | [OpenT1-linux-x64.tar.gz](https://github.com/poisson-fish/OpenT1/releases/download/v0.1.0-alpha.5/OpenT1-linux-x64.tar.gz) |
+| macOS ARM64 | [OpenT1-macos-arm64.tar.gz](https://github.com/poisson-fish/OpenT1/releases/download/v0.1.0-alpha.5/OpenT1-macos-arm64.tar.gz) |
 
-[SHA-256 checksums](https://github.com/poisson-fish/OpenT1/releases/download/main-5809f53ffe9b-381616534c3f/SHA256SUMS.txt) · [Source and dependencies](https://github.com/poisson-fish/OpenT1/releases/download/main-5809f53ffe9b-381616534c3f/OpenT1-source.tar.gz) · [Build details](https://github.com/poisson-fish/OpenT1/releases/tag/main-5809f53ffe9b-381616534c3f)
+[SHA-256 checksums](https://github.com/poisson-fish/OpenT1/releases/download/v0.1.0-alpha.5/SHA256SUMS.txt) · [Source and dependencies](https://github.com/poisson-fish/OpenT1/releases/download/v0.1.0-alpha.5/OpenT1-source.tar.gz) · [Build details](https://github.com/poisson-fish/OpenT1/releases/tag/v0.1.0-alpha.5)
 
 Read [Getting started](https://github.com/poisson-fish/OpenT1/wiki/Getting-started) for installation and platform requirements. Use [numbered releases](https://github.com/poisson-fish/OpenT1/releases) for fixed version labels. These development builds pass automated tests; consult their release notes for hardware and installed-content validation limits.
